@@ -1,11 +1,11 @@
 {
   "platform": "android",
   "env": "prod",
-  "version": "2.0.1",
-  "build": 1114,
-  "url": "https://github.com/mogalala/onestep-pos-releases/releases/download/prod-android-2.0.1-b1114/one_step_pos-prod-2.0.1.apk",
-  "size_bytes": 82401765,
-  "sha256": "c533919678a1c4eefdac52e7cc1bd509c46fe9ca4a3095ae16dad457f8c06980",
-  "published_at": "2026-11-05T15:31:28Z",
+  "version": "2.0.2",
+  "build": 1229,
+  "url": "https://github.com/mogalala/onestep-pos-releases/releases/download/prod-android-2.0.2-b1229/one_step_pos-prod-2.0.2.apk",
+  "size_bytes": 83097820,
+  "sha256": "f5f128d629186a17f130454cb3094f631d366a60537ebe6a9f12ba8a64f9b848",
+  "published_at": "2026-12-01T00:36:29Z",
   "min_supported_build": 0
 }
