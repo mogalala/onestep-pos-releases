@@ -2,10 +2,10 @@
   "platform": "windows",
   "env": "dev",
   "version": "2.0.3",
-  "build": 1261,
-  "url": "https://github.com/mogalala/onestep-pos-releases/releases/download/dev-windows-2.0.3-b1261/OneStepPOS-Dev-Setup-2.0.3.exe",
-  "size_bytes": 19187074,
-  "sha256": "2f42b31112857563362f00b4d31f5a79569fffcba6556a97e9a90439302d6f22",
-  "published_at": "2026-12-22T07:19:59Z",
+  "build": 1278,
+  "url": "https://github.com/mogalala/onestep-pos-releases/releases/download/dev-windows-2.0.3-b1278/OneStepPOS-Dev-Setup-2.0.3.exe",
+  "size_bytes": 19199792,
+  "sha256": "d950b617849ca61a40cd142e60cf974e9425c90840da1fa9ddcc57caf829c324",
+  "published_at": "2026-12-30T18:43:34Z",
   "min_supported_build": 0
 }
