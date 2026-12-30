@@ -2,10 +2,10 @@
   "platform": "android",
   "env": "dev",
   "version": "2.0.3",
-  "build": 1263,
-  "url": "https://github.com/mogalala/onestep-pos-releases/releases/download/dev-android-2.0.3-b1263/one_step_pos-dev-2.0.3.apk",
-  "size_bytes": 83366368,
-  "sha256": "3c35a8d6c820c236f49afbd1bf953b6691ed411b96b2a60a568925f957c836bd",
-  "published_at": "2026-12-23T07:35:58Z",
+  "build": 1278,
+  "url": "https://github.com/mogalala/onestep-pos-releases/releases/download/dev-android-2.0.3-b1278/one_step_pos-dev-2.0.3.apk",
+  "size_bytes": 83497664,
+  "sha256": "59e662d29c54c14961a190337440f532129fdaf36057bc2c97d12b5d0b5a15bc",
+  "published_at": "2026-12-30T18:50:23Z",
   "min_supported_build": 0
 }
